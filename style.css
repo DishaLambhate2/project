@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.container{
+    font-family: "Poppins", sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.form{
+    border: 1px solid rgba(0, 0, 0, 0.355);
+    padding: 30px;
+}
+h1{
+    font-size: 32px;
+    font-weight: 500;
+}
+p{
+    font-size: 14px;
+    font-weight: 100;
+}
+b{
+    font-weight: 600;
+}
+input{
+ padding-block: 5px;
+ padding-right: 94px;
+ padding-left: 7px;
+ border-radius: 5px;
+}
+button{
+    padding-block: 7px;
+    padding-inline: 88px;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+}
